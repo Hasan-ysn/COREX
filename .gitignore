@@ -1,0 +1,16 @@
+/target/
+/dist/
+/dist-*/
+/verification/
+/.idea/
+/.vscode/
+*.iml
+*.class
+*.jar
+*.exe
+*.zip
+*.log
+.settings/
+.project
+.classpath
+
